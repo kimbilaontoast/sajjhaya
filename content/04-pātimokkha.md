@@ -6,10 +6,8 @@
 
 Namo tassa Bhagavato arahato sammā-sambuddhassa  x 3
 
-Ȧhaṁ bhante sambahulā nānā-vatthukāyo thullaccayāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ bhante sambahulā nānā-vatthukāyo pācittiyāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ bhante sambahulā nānā-vatthukāyo dukkatāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ bhante sambahulā dubbhāsitāyo apattiyo āpanno ta patidesemi  
+Ȧhaṁ bhante sambahulā nānā-vatthukāyo thullaccayāyo */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.   
+Ȧhaṁ bhante sambahulā dubbhāsitāyo apattiyo āpanno ta patidesemi.  
 *I venerable sir, having many times fallen into grave offences of different bases, these I confess.*  
 Passasi āvuso? - *Do you see friend?*  
 Ama bhante passāmi - *Yes, venerable sir, I see.*  
@@ -20,10 +18,8 @@ Sādhu suṭṭhu bhante saṁvarissāmi x 3 - *It is well indeed venerable sir,
 
 Namo tassa Bhagavato arahato sammā-sambuddhassa  x 3
 
-Ȧhaṁ āvuso sambahulā nānā-vatthukāyo thullaccayāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ āvuso sambahulā nānā-vatthukāyo pācittiyāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ āvuso sambahulā nānā-vatthukāyo dukkatāyo apattiyo āpanno ta patidesemi  
-Ȧhaṁ āvuso sambahulā dubbhāsitāyo apattiyo āpanno ta patidesemi  
+Ȧhaṁ āvuso sambahulā nānā-vatthukāyo thullaccayāyo */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.  
+Ȧhaṁ āvuso sambahulā dubbhāsitāyo apattiyo āpanno ta patidesemi.   
 *I friend, having many times fallen into grave offences of different bases, these I confess.*  
 Passatha bhante? - *Do you see venerable sir?*  
 Ama āvuso passāmi - *Yes, friend, I see.*  
@@ -32,7 +28,41 @@ Sādhu suṭṭhu āvuso saṁvarissāmi x 3 - *It is well indeed venerable sir,
 
 ## Chants
 
-### Pubba-bhāga-nama-kāra-pātho
+### Pre-pātimokkha chants 
+
+(Yo so) Bhagavā arahaṃ sammā-sambuddho  
+Svākkhāto yena Bhagavatā dhammo  
+Supaṭipanno yassa Bhagavato sāvaka-saṅgho  
+
+Tam-mayaṃ Bhagavantaṃ sadhammaṃ sasaṅghaṃ  
+Imehi sakkārehi yathā’rahaṃ āropitehi abhipūjayāma  
+
+Sādhu no Bhante Bhagavā sucira-parinibbuto pi  
+Pacchimā-janatā’nukampa-mānasā  
+
+Ime sakkāre duggata-paṇṇākāra-bhūte paṭiggaṇhātu  
+Amhākaṃ dīgha-rattaṃ hitāya sukhāya.  
+
+(Arahaṃ) sammā-sambuddho Bhagavā  
+Buddhaṃ Bhagavantaṃ abhivādemi.  
+
+(Svākkhāto) Bhagavatā dhammo,  
+Dhammaṃ namassāmi.  
+
+(Supaṭipanno) Bhagavato sāvaka-saṅgho,  
+Saṅghaṃ namāmi.  
+
+#### Pubba-bhāga-nama-kāra-pātho
+
+(*Handa mayaṁ Buddhassa Bhagavato pubbabhāga-nama-kāraṁ karomase.*)
+
+Namo tassa Bhagavato arahato sammā-sambuddhassa  
+Namo tassa Bhagavato arahato sammā-sambuddhassa  
+Namo tassa Bhagavato arahato sammā-sambuddhassa  
+
+### Closing Chants 
+
+#### Pubba-bhāga-nama-kāra-pātho
 
 (*Handa mayaṁ Buddhassa Bhagavato pubbabhāga-nama-kāraṁ karomase.*)
 
@@ -42,7 +72,7 @@ Namo tassa Bhagavato arahato sammā-sambuddhassa
 
 *Homage to the Master, the Noble and Awakened One.*
 
-### Sacca-kiriyā-gāthā
+#### Sacca-kiriyā-gāthā
 
 (*Handa mayaṁ sacca-kiriyā-gāthāyo bhanāmase.*)
 
@@ -76,21 +106,21 @@ The Sangha is supreme for me;
 By the power of these words of truth,  
 May I be well and always safe.*  
 
-### Sīl’uddesa-pāṭho Uposath’āvasāne Sajjhāyitabbo
+#### Sīl’uddesa-pāṭho Uposath’āvasāne Sajjhāyitabbo
 
 Bhāsitam idaṃ tena Bhagavatā jānatā passatā  
-arahatā sammā-sambuddhena,
+arahatā sammā-sambuddhena,  
 Sampanna-sīlā bhikkhave viharatha  
-sampanna-pāṭimokkhā,
+sampanna-pāṭimokkhā,  
 Pāṭimokkha-saṃvara-saṃvutā viharatha  
-ācāra-gocara-sampannā,
+ācāra-gocara-sampannā,  
 Aṇu-mattesu vajjesu bhaya-dassāvī  
-samādāya sikkhatha sikkhāpadesū-ti.
+samādāya sikkhatha sikkhāpadesū-ti.  
 
 Tasmā-tih’amhehi sikkhitabbaṃ,  
-Sampanna-sīlā viharissāma sampannapāṭimokkhā,
+Sampanna-sīlā viharissāma sampannapāṭimokkhā,  
 Pāṭimokkha-saṃvara-saṃvutā viharissāma  
-ācāra-gocara-sampannā,
+ācāra-gocara-sampannā,  
 Aṇu-mattesu vajjesu bhaya-dassāvī  
 samādāya sikkhissāma sikkhāpadesū-ti,
 
@@ -125,9 +155,9 @@ We undertake the rules
 and train ourselves therein.*  
 
 *This the is the way  
-that we should train ourselves.*
+that we should train ourselves.*  
 
-### Tāyana-gāthā
+#### Tāyana-gāthā
 
 (*Handa mayaṁ tāyana-gāthāyo bhanāmase.*)
 
@@ -155,6 +185,8 @@ Yaṅ-kiñci sithilaṃ kammaṃ
 Saṅkiliṭṭhañ-ca yaṃ vataṃ  
 Saṅkassaraṃ brahma-cariyaṃ  
 Na taṃ hoti mahapphalan-ti.  
+
+*(Now let us chant the Verses of Tāyana.)*
 
 *Srive, wise one, then cut off the stream,  
 Give up craving for worldly things;  
