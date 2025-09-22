@@ -655,7 +655,7 @@ Anuttaraṃ puññakkhettaṃ lokassā-ti.
 Tam ahaṁ Sanghaṁ abhipūjayāmi  
 Tam ahaṁ Sanghaṁ sirasa namami
 
-#### Culla-maṅgala-cakka-vāḷa (Special Blessing)
+### Culla-maṅgala-cakka-vāḷa (Special Blessing)
 
 Sabba-buddh’ānubhāvena   
 sabba-dhamm’ānubhāvena  
@@ -732,13 +732,13 @@ Viruḷho Buddha-sāsane;
 Arogo sukhito hohi,  
 Saha sabbehi ñātibhi.  
 
-*(singular feminine)*  
+*(singular feminine)*   
 Sā attha-laddhā sukhitā,  
 Viruḷhā Buddha-sāsane;  
 Arogā sukhitā hohi,  
 Saha sabbehi ñātibhi.  
 
-*(plural masculine / feminine)*  
+*(plural masculine / feminine)*   
 Te attha-laddhā sukhitā,  
 Viruḷhā Buddha-sāsane;  
 Arogā sukhitā hotha,  
