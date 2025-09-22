@@ -56,9 +56,7 @@ Saṅghaṃ namāmi.
 
 (*Handa mayaṁ Buddhassa Bhagavato pubbabhāga-nama-kāraṁ karomase.*)
 
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
+Namo tassa Bhagavato arahato sammā-sambuddhassa x 3
 
 ### Closing Chants 
 
@@ -66,9 +64,7 @@ Namo tassa Bhagavato arahato sammā-sambuddhassa
 
 (*Handa mayaṁ Buddhassa Bhagavato pubbabhāga-nama-kāraṁ karomase.*)
 
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
-Namo tassa Bhagavato arahato sammā-sambuddhassa  
+Namo tassa Bhagavato arahato sammā-sambuddhassa x 3
 
 *Homage to the Master, the Noble and Awakened One.*
 
@@ -107,6 +103,8 @@ By the power of these words of truth,
 May I be well and always safe.*  
 
 #### Sīl’uddesa-pāṭho Uposath’āvasāne Sajjhāyitabbo
+
+*(Handa mayaṁ sīl'uddesa-pāthaṁ bhanāmase.)*
 
 Bhāsitam idaṃ tena Bhagavatā jānatā passatā  
 arahatā sammā-sambuddhena,  
