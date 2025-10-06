@@ -767,13 +767,19 @@ N’atthi me ettha saṃsayo.
 
 ### Kāla-dāna-sutta-gāthā (Kathina ceremony blessing)
 
-Kāle dadanti sapaññā, vadaññū vīta-maccharā;  
-Kālena dinnaṃ ariyesu, uju-bhūtesu tādisu;  
-Vippasanna-manā tassa, vipulā hoti dakkhiṇā.  
+Kāle dadanti sapaññā,    
+vadaññū vīta-maccharā;    
+Kālena dinnaṃ ariyesu,   
+uju-bhūtesu tādisu;  
+Vippasanna-manā tassa,  
+vipulā hoti dakkhiṇā.  
 
-Ye tattha anumodanti, veyyāvaccaṃ karonti vā;   
-Na tena dakkhiṇā onā, te pi puññassa bhāgino.   
-Tasmā dade appaṭivāna-citto, yattha dinnaṃ mahapphalaṃ;  
+Ye tattha anumodanti,      
+veyyāvaccaṃ karonti vā;  
+Na tena dakkhiṇā onā,   
+te pi puññassa bhāgino.   
+Tasmā dade appaṭivāna-citto,  
+yattha dinnaṃ mahapphalaṃ;  
 
 Puññāni para-lokasmiṃ,  
 Patiṭṭhā honti pāṇinan-ti.
