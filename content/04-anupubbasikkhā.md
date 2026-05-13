@@ -24,17 +24,17 @@ Samaṇā samaṇāti vo, bhikkhave, jano sañjānāti. Tumhe ca pana 'ke tumhe'
 
 tesaṁ vo, bhikkhave, evaṁsamaññānaṁ sataṁ evaṁpaṭiññānaṁ sataṁ 'ye dhammā samaṇakaraṇā ca brāhmaṇakaraṇā ca te dhamme samādāya vattissāma, evaṁ no ayaṁ amhākaṁ samaññā ca saccā bhavissati paṭiññā ca bhūtā.
 
-Yesañca mayaṁ cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhāraṁ paribhuñjāma, tesaṁ te kārā amhesu mahapphalā bhavissanti mahānisaṁsā, amhākañcevāyaṁ pabbajjā avañjhā bhavissati saphalā saudrayā'ti.Evañhi vo, bhikkhave, sikkhitabbaṁ.
+Yesañca mayaṁ cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhāraṁ paribhuñjāma, tesaṁ te kārā amhesu mahapphalā bhavissanti mahānisaṁsā, amhākañcevāyaṁ pabbajjā avañjhā bhavissati saphalā saudrayā'ti. Evañhi vo, bhikkhave, sikkhitabbaṁ.
 
 Katame ca, bhikkhave, dhammā samaṇakaraṇā ca brāhmaṇakaraṇā ca?
 
 'Hirottappena samannāgatā bhavissāmā'ti evañhi vo, bhikkhave, sikkhitabbaṁ.
 
-## Sīla 
+## Sīla - various sources
 
 ### Sīla (1) - MN 53
 
-Kathañca, mahānāma, ariyasāvako sīlasampanno hoti?
+Kathañca... ariyasāvako sīlasampanno hoti?
 
 Idha, ariyasāvako sīlavā hoti, pātimokkhasaṁvarasaṁvuto viharati ācāragocarasampanno aṇumattesu vajjesu bhayadassāvī, samādāya sikkhati sikkhāpadesu.
 
@@ -48,7 +48,11 @@ Tāya ca pana parisuddhakāyasamācāratāya nevattānukkaṁsessāma na paraṁ
 
 ### Sīla (3) - AN 10.176 / MN 27
 
-Tividhaṁ kāyena soceyyaṁ hoti; catubbidhaṁ vācāya soceyyaṁ hoti; tividhaṁ manasā soceyyaṁ hoti.
+#### 3.1
+
+Tividhaṁ kāyena soceyyaṁ hoti;    
+catubbidhaṁ vācāya soceyyaṁ hoti;  
+tividhaṁ manasā soceyyaṁ hoti.  
 
 Kathaṁ tividhaṁ kāyena soceyyaṁ hoti?
 
@@ -59,6 +63,8 @@ Adinnādānaṁ pahāya adinnādānā paṭivirato hoti dinnādāyī dinnapāṭ
 Abrahmacariyaṁ pahāya brahmacārī hoti ārācārī virato methunā gāmadhammā.
 
 ---
+
+#### 3.2
 
 Kathañca catubbidhaṁ vācāya soceyyaṁ hoti?
 
@@ -71,6 +77,8 @@ Pharusaṁ vācaṁ pahāya pharusāya vācāya paṭivirato hoti. Yā sā vāc�
 Samphappalāpaṁ pahāya samphappalāpā paṭivirato hoti kālavādī bhūtavādī atthavādī dhammavādī vinayavādī, nidhānavatiṁ vācaṁ bhāsitā kālena sāpadesaṁ pariyantavatiṁ atthasaṁhitaṁ.
 
 ---
+
+#### 3.3
 
 Kathañca tividhaṁ manasā soceyyaṁ hoti?
 
@@ -86,43 +94,39 @@ Ime dasa kusalakammapathā.
 
 So iminā ariyena sīlakkhandhena samannāgato ajjhattaṁ anavajjasukhaṁ paṭisaṁvedeti.
 
-### Sīla (5) -- Thg 17.2
-
-Anaṅgaṇassa posassa,
-niccaṁ sucigavesino;
-Vālaggamattaṁ pāpassa,
-abbhamattaṁva khāyati.
-
 ## Santutthi - MN 27
 
-So santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. So yena yeneva pakkamati samādāyeva pakkamati. Seyyathāpi nāma pakkhī sakuṇo yena yeneva ḍeti sapattabhārova ḍeti; evameva bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. So yena yeneva pakkamati samādāyeva pakkamati. 
+So santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. So yena yeneva pakkamati samādāyeva pakkamati. 
+
+Seyyathāpi nāma pakkhī sakuṇo yena yeneva ḍeti sapattabhārova ḍeti;
+
+evameva bhikkhu santuṭṭho hoti kāyaparihārikena cīvarena kucchiparihārikena piṇḍapātena. So yena yeneva pakkamati samādāyeva pakkamati. 
 
 ## Indriyasaṁvara - MN 27
 
-So cakkhunā rūpaṁ disvā na nimittaggāhī hoti nānubyañjanaggāhī.
+(So cakkhunā rūpaṁ disvā) na nimittaggāhī hoti nānubyañjanaggāhī.
 
-Yatvādhikaraṇamenaṁ cakkhundriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati cakkhundriyaṁ, cakkhundriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (cakkhundriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (cakkhundriyaṁ, cakkhundriye) saṁvaraṁ āpajjati.
 
-So sotena saddaṁ sutvā na nimittaggāhī hoti nānubyañjanaggāhī.
+(So sotena saddaṁ sutvā) na nimittaggāhī hoti nānubyañjanaggāhī.
   
-Yatvādhikaraṇamenaṁ sotindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati sotindriyaṁ, sotindriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (sotindriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (sotindriyaṁ, sotindriye) saṁvaraṁ āpajjati.
 
-So ghānena gandhaṁ ghāyitvā na nimittaggāhī hoti nānubyañjanaggāhī.
-When they notice a smell, they do not let themselves get sucked in by any characteristics or features that generate defilements.  
+(So ghānena gandhaṁ ghāyitvā) na nimittaggāhī hoti nānubyañjanaggāhī.
 
-Yatvādhikaraṇamenaṁ ghānindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati ghānindriyaṁ, ghānindriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (ghānindriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (ghānindriyaṁ, ghānindriye) saṁvaraṁ āpajjati.
 
-So jivhāya rasaṁ sāyitvā na nimittaggāhī hoti nānubyañjanaggāhī.
+(So jivhāya rasaṁ sāyitvā) na nimittaggāhī hoti nānubyañjanaggāhī.
 
-Yatvādhikaraṇamenaṁ jivhindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati jivhindriyaṁ, jivhindriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (jivhindriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (jivhindriyaṁ, jivhindriye) saṁvaraṁ āpajjati.
 
-So kāyena phoṭṭhabbaṁ phusitvā na nimittaggāhī hoti nānubyañjanaggāhī.
+(So kāyena phoṭṭhabbaṁ phusitvā) na nimittaggāhī hoti nānubyañjanaggāhī.
 
-Yatvādhikaraṇamenaṁ kāyindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati kāyindriyaṁ, kāyindriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (kāyindriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (kāyindriyaṁ, kāyindriye) saṁvaraṁ āpajjati.
 
-So manasā dhammaṁ viññāya na nimittaggāhī hoti nānubyañjanaggāhī.
+(So manasā dhammaṁ viññāya) na nimittaggāhī hoti nānubyañjanaggāhī.
 
-Yatvādhikaraṇamenaṁ manindriyaṁ asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati manindriyaṁ, manindriye saṁvaraṁ āpajjati.
+Yatvādhikaraṇamenaṁ (manindriyaṁ) asaṁvutaṁ viharantaṁ abhijjhādomanassā pāpakā akusalā dhammā anvāssaveyyuṁ tassa saṁvarāya paṭipajjati, rakkhati (manindriyaṁ, manindriye) saṁvaraṁ āpajjati.
 
 So iminā ariyena indriyasaṁvarena samannāgato ajjhattaṁ abyāsekasukhaṁ paṭisaṁvedeti.
 
@@ -138,11 +142,11 @@ Iti purāṇañca vedanaṁ paṭihaṅkhāmi, navañca vedanaṁ na uppādessā
 
 Ariyasāvako divasaṁ caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodheti,
 
-rattiyā paṭhamaṁ yāmaṁ caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodheti,
+(rattiyā paṭhamaṁ yāmaṁ) caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodheti,
 
-rattiyā majjhimaṁ yāmaṁ dakkhiṇena passena sīhaseyyaṁ kappeti, pāde pādaṁ accādhāya, sato sampajāno, uṭṭhānasaññaṁ manasi karitvā,
+(rattiyā majjhimaṁ yāmaṁ) dakkhiṇena passena sīhaseyyaṁ kappeti, pāde pādaṁ accādhāya, sato sampajāno, uṭṭhānasaññaṁ manasi karitvā,
 
-rattiyā pacchimaṁ yāmaṁ paccuṭṭhāya caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodheti.
+(rattiyā pacchimaṁ yāmaṁ) paccuṭṭhāya caṅkamena nisajjāya āvaraṇīyehi dhammehi cittaṁ parisodheti.
 
 ## Satisampajañña -- MN 27
 
@@ -151,7 +155,7 @@ So abhikkante paṭikkante sampajānakārī hoti,
 samiñjite pasārite sampajānakārī hoti,  
 saṅghāṭipattacīvaradhāraṇe sampajānakārī hoti,  
 asite pīte khāyite sāyite sampajānakārī hoti,  
-uccārapassāvakamme sampajānakārī hoti,
+uccārapassāvakamme sampajānakārī hoti,  
 gate ṭhite nisinne sutte jāgarite bhāsite tuṇhībhāve sampajānakārī hoti.  
 
 ## Viveka -- MN 27

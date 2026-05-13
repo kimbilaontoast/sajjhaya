@@ -9,8 +9,7 @@ Install [pandoc](https://pandoc.org/installing.html).
 From the `/epub` directory, run:
 
 ```bash
-pandoc content/*.md -o build/uddesa.epub --toc --toc-depth=4 --metadat
-a-file=metadata.yml --epub-title-page=false
+pandoc content/*.md -o build/uddesa.epub --toc --toc-depth=4 --metadata-file=metadata.yml --epub-title-page=false
 ```
 
 Current version built with pandoc 3.1.11.1
