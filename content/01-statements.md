@@ -24,15 +24,15 @@ I offer up this very life to the Buddha.
 
 I take refuge in the Buddha, Dhamma, and Sangha, and I dedicate my life to the triple gem. This Dhamma is the most important thing in my life. 
 
-I am a dedicated meditator. I take sitting and walking as the mainstay of my monastic life. It's something that I love doing; it makes me feel happy, whole, and heals me. The stillness I feel in meditation is powerful, and will lead to liberation. 
+I am a dedicated meditator. I take sitting and walking as the mainstay of my monastic life. The stillness I feel in meditation is powerful, and will lead to liberation. 
 
 I am a dedicated student. I do some study everyday and I am committed to learning the dhammavinaya - my progress is atomic, and consistent.  
 
-Please bless me with the wisdom to understand and realise the four noble truths, to attain the bliss of Nibbāna, and the end of rebirth in saṁsara.
+Please bless me with the wisdom to understand and realise the four noble truths, to attain the bliss of Nibbāna in this lifetime, and the end of rebirth in saṁsara.
 
 ## Dedication of Merit
 
-By the power of the Buddha, Dhamma, and Sangha, I share the merits I have accumulated from the past to the present, with all my family, relatives, and guardian devas in this lifetime, and all previous lives, as well as people who have ill-will towards me. 
+By the power of the Buddha, Dhamma, and Sangha, I share the merits I have accumulated from the past to the present, with all my family, relatives, and guardian devas, as well as people who have ill-will towards me. 
 
-I share these merits with all beings that live around my kuti, in Country, and all beings from all planes of existence who are in need of merit. May all of you be able to joyfully accept the merits I share, and have all your needs fulfilled and wishes granted. 
+I share these merits with all beings that live around my kuti, in Country, and all beings from all planes of existence who are in need of merit. May all of you be able rejoice in the merits I share, and have all your wishes granted. 
 

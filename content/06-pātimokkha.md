@@ -202,7 +202,7 @@ One-pointedness is out of reach.*
 *With vigour he should strive indeed  
 To do the deeds that should be done;  
 Renunciants who are too slack  
-Stir up the dirst and scatter dust.*  
+Stir up the dirt and scatter dust.*  
 
 *Do not do and evil act,  
 For afterwards must come remorse.  
