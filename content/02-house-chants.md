@@ -57,168 +57,155 @@ Vidhimhi homi, tejavā.
 
 ### Maṅgala-sutta 
 
-Asevanā ca bālānaṃ,  
-Paṇḍitānañ ca sevanā;  
-Pūjā ca pūjanīyānaṃ,  
-Etam maṅgalam-uttamaṃ.    
+(Evaṁ me sutaṁ) Ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jeta-vane anāthapiṇḍikassa ārāme. 
 
-Paṭirūpa-desa-vāso ca,  
-Pubbe ca kata-puññatā;  
-Atta-sammā-paṇidhi ca,  
-Etam maṅgalam-uttamaṃ  
+Atha kho aññatarā devatā abhikkantāya rattiyā abhikkanta-vaṇṇā kevala-kappaṁ jeta-vanaṁ obhāsetvā yena bhagavā ten’upasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekam-antaṁ aṭṭhāsi. 
 
-Bāhu-saccañ-ca sippañ-ca,  
-Vinayo ca susikkhito:  
-Subhāsitā ca yā vācā,  
-Etam maṅgalam-uttamaṃ.    
+Ekam-antaṁ ṭhitā kho sā devatā bhagavantaṁ gāthāya ajjhabhāsi:
 
-Mātā-pitu-upaṭṭhānaṃ,  
-Putta-dārassa saṅgaho;  
-Anākulā ca kammantā,  
-Etam maṅgalam-uttamaṃ.    
+“Bahū devā manussā ca, maṅgalāni acintayuṁ;   
+Ākaṅkhamānā sotthānaṁ, brūhi maṅgalam-uttamaṁ.”   
 
-Dānañ-ca dhamma-cariyā ca,  
-Ñātakānañ-ca saṅgaho;  
-Anavajjāni kammāni,  
-Etam maṅgalam-uttamaṃ.    
+“Asevanā ca bālānaṁ, paṇḍitānañ-ca sevanā;   
+Pūjā ca pūjanīyānaṁ, etaṁ maṅgalam-uttamaṁ.   
+  
+Patirūpa-desa-vāso ca, pubbe ca kata-puññatā;   
+Atta-sammā-paṇidhi ca, etaṁ maṅgalam-uttamaṁ.    
 
-Āratī viratī pāpā,  
-Majja-pānā ca saññamo;  
-Appamādo ca dhammesu,  
-Etam maṅgalam-uttamaṃ.    
+Bāhu-saccañ-ca sippañ-ca, vinayo ca susikkhito;   
+Subhāsitā ca yā vācā, etaṁ maṅgalam-uttamaṁ.    
 
-Gāravo ca nivāto ca,  
-Santuṭṭhī ca katañ-ñutā;  
-Kālena dhammassavanaṃ,  
-Etam maṅgalam-uttamaṃ.    
+Mātā-pitu-upaṭṭhānaṁ, putta-dārassa saṅgaho;   
+Anākulā ca kammantā, etaṁ maṅgalam-uttamaṁ.    
 
-Khantī ca sovacassatā,  
-Samaṇānañ-ca dassanaṃ;  
-Kālena dhamma-sākacchā,  
-Etam maṅgalam-uttamaṃ.    
+Dānañ-ca dhamma-cariyā ca, ñātakānañ-ca saṅgaho;     
+Anavajjāni kammāni, etaṁ maṅgalam-uttamaṁ.    
 
-Tapo ca brahma-cariyañ-ca,  
-Ariya-saccāna-dassanaṃ;  
-Nibbāna-sacchikiriyā ca,  
-Etam maṅgalam-uttamaṃ.    
+Āratī viratī pāpā, majja-pānā ca saṁyamo;   
+Appamādo ca dhammesu, etaṁ maṅgalam-uttamaṁ.    
 
-Phuṭṭhassa loka-dhammehi,  
-Cittaṃ yassa na kampati;  
-Asokaṃ virajaṃ khemaṃ,  
-Etam maṅgalam-uttamaṃ.    
+Gāravo ca nivāto ca, santuṭṭhī ca kataññutā;   
+Kālena dhammassavanaṁ, etaṁ maṅgalam-uttamaṁ.    
 
-Etādisāni katvāna,  
-Sabbattha-m-aparājitā;  
-Sabbattha sotthiṃ gacchanti,  
-Tan-tesaṃ maṅgalam-uttaman ti.    
+Khantī ca sovacassatā, samaṇānañ-ca dassanaṁ;     
+Kālena dhamma-sākacchā, etaṁ maṅgalam-uttamaṁ.    
+
+Tapo ca brahma-cariyañ-ca, ariya-saccāna dassanaṁ;     
+Nibbāna-sacchikiriyā ca, etaṁ maṅgalam-uttamaṁ.    
+
+Phuṭṭhassa loka-dhammehi, cittaṁ yassa na kampati;     
+Asokaṁ virajaṁ khemaṁ, etaṁ maṅgalam-uttamaṁ.    
+
+Etādisāni katvāna, Sabbattha-maparājitā;     
+Sabbattha sotthiṁ gacchanti, Taṁ tesaṁ maṅgalam-uttamaṁ”ti.    
 
 ### Cha Ratana-Paritta-Gāthā 
 
-Yānīdha bhūtāni samāgatāni,  
-Bhummāni vā yāni va antalikkhe.  
-Sabb’eva bhūtā sumanā bhavantu,  
-Atho pi sakkacca suṇantu bhāsitaṃ.
+(Yānīdha bhūtāni) samāgatāni,  
+Bhummāni vā yāni va antalikkhe;  
+Sabbeva bhūtā sumanā bhavantu,   
+Atho-pi sakkacca suṇantu bhāsitaṁ.  
 
 Tasmā hi bhūtā nisāmetha sabbe,  
-Mettaṃ karotha mānusiyā pajāya.  
-Divā ca ratto ca haranti ye baliṃ,  
-Tasmā hi ne rakkhatha appamattā.
+Mettaṁ karotha mānusiyā pajāya;   
+Divā ca ratto ca haranti ye baliṁ,  
+Tasmā hi ne rakkhatha appamattā.   
 
-Yaṅ kiñci vittaṃ idha vā huraṃ vā,    
-Saggesu vā yaṃ ratanaṃ paṇītaṃ;   
-Na no samaṃ atthi Tathāgatena,   
-Idam pi Buddhe ratanaṃ paṇītaṃ;   
-Etena saccena suvatthi hotu. 
-
-Khayaṃ virāgaṃ amataṃ paṇītaṃ,    
-Yad-ajjhagā Sakya-munī samāhito;    
-Na tena dhammena sam’atthi kiñci,    
-Idam pi Dhamme ratanaṃ paṇītaṃ;    
-Etena saccena suvatthi hotu.    
-
-Yam buddha-seṭṭho parivaṇṇayī suciṃ,  
-Samādhim-ānantarikañ-ñām-āhu;  
-Samādhinā tena samo na vijjati,  
-Idam pi Dhamme ratanaṃ paṇītaṃ;  
-Etena saccena suvatthi hotu.    
-
-Ye puggalā aṭṭha sataṃ pasaṭṭhā,  
-Cattāri etāni yugāni honti;  
-Te dakkhiṇeyyā Sugatassa sāvakā,  
-Etesu dinnāni mahapphalāni;  
-Idam pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.    
-
-Ye suppayuttā manasā daḷhena,  
-Nikkāmino Gotama-sāsanamhi;  
-Te patti-pattā amataṃ vigayha,  
-Laddhā mudhā nibbutiṃ bhuñjamānā;  
-Idam pi Saṅghe ratanaṃ paṇītaṃ,  
+Yaṁ kiñci vittaṁ idha vā huraṁ vā,   
+Saggesu vā yaṁ ratanaṁ paṇītaṁ;   
+Na no samaṁ atthi tathāgatena,   
+Idam-pi buddhe ratanaṁ paṇītaṁ;   
 Etena saccena suvatthi hotu.   
 
-Yath’inda-khīlo paṭhaviṃ sito siyā,  
-Catubbhi vātebhi asampakampiyo.  
-Tathūpamaṃ sappurisaṃ vadāmi,  
-Yo ariya-saccāni avecca passati.  
-Idam-pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.
+Khayaṁ virāgaṁ amataṁ paṇītaṁ,   
+Yad-ajjhagā sakyamunī samāhito;   
+Na tena dhammena sam’atthi kiñci,   
+Idam-pi dhamme ratanaṁ paṇītaṁ;   
+Etena saccena suvatthi hotu.   
 
-Ye ariya-saccāni vibhāvayanti,  
-Gambhīra-paññena sudesitāni.  
-Kiñ-cāpi te honti bhusappamattā,  
-Na te bhavaṃ aṭṭhamam-ādiyanti.  
-Idam-pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.
+Yaṁ buddha-seṭṭho parivaṇṇayī suciṁ,   
+Samādhim-ānantarikañ-ñam-āhu;   
+Samādhinā tena samo na vijjati, 
+Idam-pi dhamme ratanaṁ paṇītaṁ;   
+Etena saccena suvatthi hotu.   
 
-Sahā v’assa dassana-sampadāya,  
-Tay’assu dhammā jahitā bhavanti.  
-Sakkāya-diṭṭhi vicikicchitañ-ca,  
-Sīlabbataṃ vā pi yad-atthi kiñci.  
-Catūh’apāyehi ca vippamutto,  
-Cha cābhiṭhānāni abhabbo kātuṃ.  
-Idam-pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.
+Ye puggalā aṭṭha sataṁ pasatthā,   
+Cattāri etāni yugāni honti;   
+Te dakkhiṇeyyā sugatassa sāvakā,   
+Etesu dinnāni mahapphalāni;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Kiñ-cāpi so kammaṃ karoti pāpakaṃ,  
-Kāyena vācā uda cetasā vā.  
-Abhabbo so tassa paṭicchadāya,  
-Abhabbatā diṭṭha-padassa vuttā.  
-Idam-pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.  
+Ye suppayuttā manasā daḷhena,   
+Nikkāmino gotama-sāsanamhi;   
+Te patti-pattā amataṁ vigayha,   
+Laddhā mudhā nibbutiṁ bhuñjamānā;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Vanappagumbe yathā phussi-t-agge,  
-Gimhāna-māse paṭhamasmiṃ gimhe.  
-Tathūpamaṃ dhamma-varaṃ adesayi,  
-Nibbāna-gāmiṃ paramaṃ hitāya.  
-Idam-pi Buddhe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.
+Yath’indakhīlo pathaviṁ sito siyā,  
+Catubbhi vātebhi asampakampiyo;   
+Tathūpamaṁ sappurisaṁ vadāmi,   
+Yo ariya-saccāni avecca passati;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Varo varañ-ñū vara-do var’āharo,  
-Anuttaro dhamma-varaṃ adesayi.  
-Idam-pi Buddhe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.
+Ye ariya-saccāni vibhāvayanti,   
+Gambhīra-paññena sudesitāni;   
+Kiñcāpi te honti bhusappamattā,   
+Na te bhavaṁ aṭṭhamam-ādiyanti;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Khīṇaṃ purāṇaṃ navaṃ n’atthi sambhavaṃ,  
-Viratta-citt’āyatike bhavasmiṃ;  
-Te khīṇa-bījā aviruḷhi-chandā,  
-Nibbanti dhīrā yathā’yam padīpo;  
-Idam pi Saṅghe ratanaṃ paṇītaṃ,  
-Etena saccena suvatthi hotu.    
+Sahā‘va-ssa dassana-sampadāya,   
+Tayassu dhammā jahitā bhavanti;   
+Sakkāya-diṭṭhi vicikicchitañ-ca,   
+Sīlabbataṁ vā pi yad-atthi kiñci.   
+Catūh’apāyehi ca vippamutto,     
+Cha cābhiṭhānāni abhabbo kātuṁ;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Yānīdha bhūtāni samāgatāni,  
-Bhummāni vā yāni va antalikkhe.  
-Tathāgataṃ deva-manussa-pūjitaṃ,  
-Buddhaṃ namassāma suvatthi hotu.
+Kiñcāpi so kammaṁ karoti pāpakaṁ,   
+Kāyena vācā uda cetasā vā;   
+Abhabbo so tassa paṭicchadāya,   
+Abhabbatā diṭṭha-padassa vuttā;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Yānīdha bhūtāni samāgatāni,  
-Bhummāni vā yāni va antalikkhe.  
-Tathāgataṃ deva-manussa-pūjitaṃ,  
-Dhammaṃ namassāma suvatthi hotu.
+Vanappagumbe yathā phussitagge,   
+Gimhāna-māse paṭhamasmiṁ gimhe;   
+Tathūpamaṁ dhamma-varaṁ adesayi,   
+Nibbāna-gāmiṁ paramaṁ hitāya;   
+Idam-pi buddhe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
 
-Yānīdha bhūtāni samāgatāni,  
-Bhummāni vā yāni va antalikkhe.  
-Tathāgataṃ deva-manussa-pūjitaṃ,  
-Saṅghaṃ namassāma suvatthi hotū-ti.
+Varo varaññū varado varāharo,   
+Anuttaro dhamma-varaṁ adesayi;   
+Idampi buddhe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
+
+Khīṇaṁ purāṇaṁ navaṁ natthi sambhavaṁ,   
+Viratta-citt’āyatike bhavasmiṁ;   
+Te khīṇa-bījā avirūḷhi-chandā,   
+Nibbanti dhīrā yathā’yaṁ padīpo;   
+Idam-pi saṅghe ratanaṁ paṇītaṁ,   
+Etena saccena suvatthi hotu.   
+
+Yānīdha bhūtāni samāgatāni,   
+Bhummāni vā yāni va antalikkhe;   
+Tathāgataṁ devamanussa-pūjitaṁ,   
+Buddhaṁ namassāma suvatthi hotu.   
+
+Yānīdha bhūtāni samāgatāni,   
+Bhummāni vā yāni va antalikkhe;   
+Tathāgataṁ devamanussapūjitaṁ,   
+Dhammaṁ namassāma suvatthi hotu.   
+
+Yānīdha bhūtāni samāgatāni,   
+Bhummāni vā yāni va antalikkhe;   
+Tathāgataṁ devamanussapūjitaṁ,   
+Saṅghaṁ namassāma suvatthi hotū-ti.  
 
 ### Karaṇīya-metta-sutta
 
