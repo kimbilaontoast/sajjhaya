@@ -6,7 +6,7 @@
 
 Namo tassa Bhagavato arahato sammā-sambuddhassa.  x 3  
 
-Ȧhaṁ bhante sambahulā nānā-vatthukāyo thullaccayāyo */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.  
+Ȧhaṁ bhante sambahulā nānā-vatthukāyo *thullaccayāyo* */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.  
 
 Ȧhaṁ bhante sambahulā *dubbhāsitāyo* apattiyo āpanno ta patidesemi.  
 
@@ -22,7 +22,7 @@ Sādhu suṭṭhu bhante saṁvarissāmi x 3
 
 Namo tassa Bhagavato arahato sammā-sambuddhassa.  x 3  
 
-Ȧhaṁ āvuso sambahulā nānā-vatthukāyo thullaccayāyo */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.   
+Ȧhaṁ āvuso sambahulā nānā-vatthukāyo *thullaccayāyo* */ pācittiyāyo / dukkatāyo* apattiyo āpanno ta patidesemi.   
 
 Ȧhaṁ āvuso sambahulā *dubbhāsitāyo* apattiyo āpanno ta patidesemi.   
 
