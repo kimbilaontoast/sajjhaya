@@ -1,15 +1,17 @@
 # Statements
 
-## Country
+## Homage
 
-Namo tassa Bhagavato arahato sammā sambuddhassa. (×3)   
-Homage to the Blessed One, the Worthy One, the Rightly Self-awakened One.
+Namo tassa Bhagavato arahato sammā sambuddhassa. (×3)  
+Homage to the Blessed One, the Worthy One, the Rightly Self-awakened One.  
 
-Wallaweeran bullakananya.  
-Bad spirit go away.
+Imāhaṁ Bhagava atthabhāvaṁ tumhākaṁ pariccajāmi. (×3)  
+I offer up this very life to the Buddha.  
 
+Wallaweeran bullakananya.    
+*Bad spirit go away.*  
 Kwobradan JinJin nalladar nyenning.  
-Good spirit sit on our bodies.
+*Good spirit sit on our bodies.*  
 
 ## Asking for forgiveness
 
@@ -19,20 +21,17 @@ I forgive all beings that have harmed me. May all of us forgive each other and b
 
 ## Commitment Statement
 
-Imāhaṁ Bhagava atthabhāvaṁ tumhākaṁ pariccajāmi. (×3)  
-I offer up this very life to the Buddha.
+I am a samaṇa. I take refuge in the Buddha, Dhamma, and Sangha. I give my life to the triple gem. 
 
-I take refuge in the Buddha, Dhamma, and Sangha, and I dedicate my life to the triple gem. This Dhamma is the most important thing in my life. 
+Sitting and walking is the foundation of my monastic life. The stillness I feel in meditation is powerful, and will lead to liberation. 
 
-I am a dedicated meditator. I take sitting and walking as the mainstay of my monastic life. The stillness I feel in meditation is powerful, and will lead to liberation. 
+I am committed to learning the dhammavinaya - my progress is atomic, and consistent.  
 
-I am a dedicated student. I do some study everyday and I am committed to learning the dhammavinaya - my progress is atomic, and consistent.  
-
-Please bless me with the wisdom to understand and realise the four noble truths, to attain the bliss of Nibbāna in this lifetime, and the end of rebirth in saṁsara.
+I give my life to understanding the four noble truths, attaining the bliss of Nibbāna in this lifetime, and realising the end of rebirth in saṁsara.
 
 ## Dedication of Merit
 
-By the power of the Buddha, Dhamma, and Sangha, I share the merits I have accumulated from the past to the present, with all my family, relatives, and guardian devas, as well as people who have ill-will towards me. 
+I share all the merit I have made, from the past to the present, with all my family, relatives, and guardian devas, as well as people who have ill-will towards me. 
 
-I share these merits with all beings that live around my kuti, in Country, and all beings from all planes of existence who are in need of merit. May all of you be able rejoice in the merits I share, and have all your wishes granted. 
+I share this merit with all beings that live around my kuti, in Country, and all beings in all planes of existence who are in need of merit. May all of you rejoice in the merits I share, and have all your wishes satisfied.
 
