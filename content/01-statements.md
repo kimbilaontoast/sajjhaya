@@ -8,7 +8,7 @@ Homage to the Blessed One, the Worthy One, the Rightly Self-awakened One.
 Imāhaṁ Bhagava atthabhāvaṁ tumhākaṁ pariccajāmi. (×3)  
 I offer up this very life to the Buddha.  
 
-Wallaweeran bullakananya.    
+Wallaweeran nullakananya.    
 *Bad spirit go away.*  
 Kwobradan JinJin nalladar nyenning.  
 *Good spirit sit on our bodies.*  
