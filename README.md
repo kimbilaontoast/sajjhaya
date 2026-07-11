@@ -1,4 +1,4 @@
-# Uddesa
+# Sajjhāya
 
 This is a little EPUB for my growing collection of recitations in Dhammavinaya. 
 

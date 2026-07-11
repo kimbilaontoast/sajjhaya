@@ -11,7 +11,7 @@ adapted from EPUB design by Samanera Saṅkata.
 
 # {epub:type=titlepage .unnumbered .unlisted}
 <div class="text-center">
-Uddesa
+Sajjhāya
 
 Recitations in Dhammavinaya
 

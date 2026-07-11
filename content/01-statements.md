@@ -33,5 +33,5 @@ I give my life to understanding the four noble truths, attaining the bliss of Ni
 
 I share all the merit I have made, from the past to the present, with all my family, relatives, and guardian devas, as well as people who have ill-will towards me. 
 
-I share this merit with all beings that live around my kuti, in Country, and all beings in all planes of existence who are in need of merit. May all of you rejoice in the merits I share, and have all your wishes satisfied.
+I share this merit with all beings that live around my kuti, in Country, and all beings in all planes of existence who are in need of merit. May all of you rejoice in the merits I share, and have all your wishes granted. 
 
